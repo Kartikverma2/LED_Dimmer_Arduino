@@ -2,44 +2,42 @@
 # Arduino LED Dimmer Project
 
 ## Overview
-Ye project ek simple LED dimmer circuit hai jo Arduino ki PWM (Pulse Width Modulation) capability ka use karta hai. Isme user ek potentiometer ya digital input ki help se LED ki brightness ko smoothly adjust kar sakta hai.
+This project is a simple LED dimmer circuit that uses Arduino's PWM (Pulse Width Modulation) capability. The user can smoothly adjust the brightness of an LED using a potentiometer or digital input.
 
 ## Features
-- LED brightness ko dynamically adjust karne ka function
-- PWM ke through analog-like dimming
-- Real-time user control (potentiometer/digital inputs)
-- Basic circuit understanding ke liye suitable
+- Dynamic adjustment of LED brightness
+- Analog-like dimming using PWM
+- Real-time user control via potentiometer or digital inputs
+- Suitable for basic circuit learning
 
 ## Components Used
-- Arduino uno r4 wifi
+- Arduino (Uno/R3/ESP8266, etc.)
 - LED
-- 220Ω resistor (LED ke sath)
-- Potentiometer (10kΩ) ya push button
+- 220Ω resistor (for the LED)
+- Potentiometer (10kΩ) or push button
 - Jumper wires
 - Breadboard
 
 ## Circuit Diagram
-- Potentiometer ka ek end 5V, doosra GND, aur middle pin Arduino ke analog pin par
-- LED ko resistor ke through Arduino ke PWM/digital output par connect karein
+- Connect one end of the potentiometer to 5V, the other to GND, and the middle pin to Arduino's analog input pin.
+- Connect the LED, through a resistor, to an Arduino PWM/digital output pin.
 
 
 ## How to Use
-- Arduino, LED, potentiometer ko breadboard par connect karein (as per diagram).
-- Code upload karne ke baad potentiometer ghuma kar LED ki brightness change dekhein.
-- Experiment karne ke liye button ka bhi use kar sakte hain.
+1. Connect the Arduino, LED, and potentiometer on the breadboard as per the circuit diagram.
+2. Upload the code and turn the potentiometer to see the LED brightness change.
+3. Optionally, experiment by using a button as the input.
 
 ## Applications
 - Mood lighting
-- Automotive interior lights
+- Automotive interior lighting
 - DIY home automation
-- Sensor output indication
+- Indicating sensor output levels
 
 ## Credits
-Project created by Kartik Verma for learning embedded systems & PWM concepts.
+Project created by Kartik Verma for embedded systems and PWM concept learning.
 
 ## Video of Project
 [Project Video link](https://drive.google.com/file/d/1szqdKE-J6q1clcvM0AQktq1sE1yJlEXG/view?usp=sharing)
-
-
 
 
